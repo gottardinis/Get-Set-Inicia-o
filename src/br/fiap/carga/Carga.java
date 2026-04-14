@@ -13,6 +13,7 @@ public class Carga {
     public Carga( String destino, Cliente cliente) {
         this.destino = destino;
         this.cliente = cliente;
+
         Random random = new Random();
         this.id = random.nextInt(1000,9999);
         this.peso = random.nextDouble(1000,5000);
@@ -41,4 +42,17 @@ public class Carga {
     public int getId() {
         return id;
     }
+
+    public String getDados (){
+        String auxiliar = "";
+
+        auxiliar += "ID: " + id + "\n";
+        auxiliar += "Destino: " + destino + "\n";
+        auxiliar += "Peso: " + peso + " kg \n";
+        auxiliar += "Cliente: " + cliente.getDados() + "\n";
+
+        return auxiliar;
+    }
+
+
 }

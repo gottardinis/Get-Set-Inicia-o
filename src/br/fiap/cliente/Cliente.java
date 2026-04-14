@@ -25,6 +25,15 @@ public class Cliente {
         return cnpj;
     }
 
+    public String getDados (){
+        // lembrar que a variavel dentro de um metodo é burra, ent tem que zerar
+        String auxiliar= "";
+
+        auxiliar += "CNPJ: " + cnpj + "\n";
+        auxiliar += "Cliente: " + cliente + "\n";
+
+        return auxiliar;
+    }
 
 
 }
